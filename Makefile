@@ -19,7 +19,7 @@ help:
 	@echo "  $(GREEN)make build$(RESET)                   Build container image"
 	@echo "  $(GREEN)make run-dry$(RESET)                 Test run (dry-run mode)"
 	@echo "  $(GREEN)make run$(RESET)                     Run sync once"
-	@echo "  $(GREEN)make run MAX_SONGS=20$(RESET)        Run with custom episode limit $(YELLOW)(default: 25)$(RESET)"
+	@echo "  $(GREEN)make run MAX_SONGS=20$(RESET)        Run with custom episode limit $(YELLOW)(default: 15)$(RESET)"
 	@echo "  $(GREEN)make discover$(RESET)                Find folder/playlist IDs"
 	@echo "  $(GREEN)make list$(RESET)                    List current playlist contents"
 	@echo ""
